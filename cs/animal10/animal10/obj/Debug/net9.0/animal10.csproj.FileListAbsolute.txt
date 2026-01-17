@@ -1,0 +1,14 @@
+D:\HW10_653120100101\cs\animal10\animal10\obj\Debug\net9.0\animal10.GeneratedMSBuildEditorConfig.editorconfig
+D:\HW10_653120100101\cs\animal10\animal10\obj\Debug\net9.0\animal10.AssemblyInfoInputs.cache
+D:\HW10_653120100101\cs\animal10\animal10\obj\Debug\net9.0\animal10.AssemblyInfo.cs
+D:\HW10_653120100101\cs\animal10\animal10\obj\Debug\net9.0\animal10.csproj.CoreCompileInputs.cache
+D:\HW10_653120100101\cs\animal10\animal10\bin\Debug\net9.0\animal10.exe
+D:\HW10_653120100101\cs\animal10\animal10\bin\Debug\net9.0\animal10.deps.json
+D:\HW10_653120100101\cs\animal10\animal10\bin\Debug\net9.0\animal10.runtimeconfig.json
+D:\HW10_653120100101\cs\animal10\animal10\bin\Debug\net9.0\animal10.dll
+D:\HW10_653120100101\cs\animal10\animal10\bin\Debug\net9.0\animal10.pdb
+D:\HW10_653120100101\cs\animal10\animal10\obj\Debug\net9.0\animal10.dll
+D:\HW10_653120100101\cs\animal10\animal10\obj\Debug\net9.0\refint\animal10.dll
+D:\HW10_653120100101\cs\animal10\animal10\obj\Debug\net9.0\animal10.pdb
+D:\HW10_653120100101\cs\animal10\animal10\obj\Debug\net9.0\animal10.genruntimeconfig.cache
+D:\HW10_653120100101\cs\animal10\animal10\obj\Debug\net9.0\ref\animal10.dll
